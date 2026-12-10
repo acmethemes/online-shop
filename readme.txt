@@ -50,13 +50,6 @@ Online Shop bundles the following third-party resources:
 
 == Screenshots ==
 
-- https://pixabay.com/en/girl-model-female-women-portrait-2177364/- License CC0 Public Domain
-- https://pixabay.com/en/toys-shop-sale-stock-2938508/ - License CC0 Public Domain
-- https://pixabay.com/en/people-woman-girl-female-shopping-2594683/ - License CC0 Public Domain
-- https://pixabay.com/en/shoes-lebron-nike-spalding-1011596/ - License CC0 Public Domain
-- https://pixabay.com/en/milk-shake-milkshake-drink-2585099/ - License CC0 Public Domain
-- https://pixabay.com/en/converse-chucks-shoes-sneakers-2483523/ - License CC0 Public Domain
-- https://pixabay.com/en/raspberry-berry-ripe-2023404/ - License CC0 Public Domain
 
 
 == Other Images ==
